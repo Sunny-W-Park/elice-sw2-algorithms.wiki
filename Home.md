@@ -3,6 +3,6 @@ Welcome to the elice-sw2-algorithms wiki!
 * [기록 양식(markdown)](https://github.com/Sunny-W-Park/elice-sw2-algorithms/wiki/%EA%B8%B0%EB%A1%9D-%EC%96%91%EC%8B%9D(markdown))
 * [220421_w1_구현](https://github.com/Sunny-W-Park/elice-sw2-algorithms/wiki/220421_w1_%EA%B5%AC%ED%98%84)
 * [220428_w2_엘리스_구현,수학](https://github.com/Sunny-W-Park/elice-sw2-algorithms/wiki/220428_w2_%EC%97%98%EB%A6%AC%EC%8A%A4_%EA%B5%AC%ED%98%84,%EC%88%98%ED%95%99)
-* [220428_w2_프로그래머스_고득점kit_1차시]()
+* [220428_w2_프로그래머스_고득점kit_1차시](https://github.com/Sunny-W-Park/elice-sw2-algorithms/wiki/220428_w2_%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4_%EA%B3%A0%EB%93%9D%EC%A0%90kit_1%EC%B0%A8%EC%8B%9C)
 * [220505_w3_DP](https://github.com/Sunny-W-Park/elice-sw2-algorithms/wiki/220505_w3_DP)
 * [220512_w4_DFS_BFS](https://github.com/Sunny-W-Park/elice-sw2-algorithms/wiki/220512_w4_DFS-BFS)
