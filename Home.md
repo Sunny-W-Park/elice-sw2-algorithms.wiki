@@ -6,4 +6,4 @@ Welcome to the elice-sw2-algorithms wiki!
 * [220428_w2_프로그래머스_고득점kit_1차시](https://github.com/Sunny-W-Park/elice-sw2-algorithms/wiki/220428_w2_%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8%EC%8A%A4_%EA%B3%A0%EB%93%9D%EC%A0%90kit_1%EC%B0%A8%EC%8B%9C)
 * [220505_w3_DP](https://github.com/Sunny-W-Park/elice-sw2-algorithms/wiki/220505_w3_DP)
 * [220512_w4_DFS_BFS](https://github.com/Sunny-W-Park/elice-sw2-algorithms/wiki/220512_w4_DFS-BFS)
-* [220519_w5](https://github.com/Sunny-W-Park/elice-sw2-algorithms/wiki/220519_w5)
+* [220519_w5_랜덤유형](https://github.com/Sunny-W-Park/elice-sw2-algorithms/wiki/220519_w5_랜덤유형)
