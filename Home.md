@@ -7,5 +7,5 @@ Welcome to the elice-sw2-algorithms wiki!
 * [220505_w3_DP](https://github.com/Sunny-W-Park/elice-sw2-algorithms/wiki/220505_w3_DP)
 * [220512_w4_DFS_BFS](https://github.com/Sunny-W-Park/elice-sw2-algorithms/wiki/220512_w4_DFS-BFS)
 * [220519_w5_랜덤유형](https://github.com/Sunny-W-Park/elice-sw2-algorithms/wiki/220519_w5_랜덤유형)
-* [1차 스터디종료소감](https://github.com/Sunny-W-Park/elice-sw2-algorithms/wiki/1차_스터디종료소감)
+* [1차 스터디종료소감](https://github.com/Sunny-W-Park/elice-sw2-algorithms/wiki/1%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94%EC%A2%85%EB%A3%8C%EC%86%8C%EA%B0%90)
 
